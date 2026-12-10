@@ -1,5 +1,5 @@
 {
-  "version": "1.6.2",
+  "version": "1.6.3",
   "url": "https://raw.githubusercontent.com/yuseok-ai/sketchup-auto-elevation/main/auto_elevation_exporter.rbz",
   "notes": "다중 동 동일 축척 4면 입면도 및 GitHub 원격 자동 업데이트 기능 탑재"
 }
