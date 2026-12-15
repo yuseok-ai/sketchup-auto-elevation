@@ -1,5 +1,5 @@
 {
-  "version": "1.6.9",
+  "version": "1.7.0",
   "url": "https://raw.githubusercontent.com/yuseok-ai/sketchup-auto-elevation/main/auto_elevation_exporter.rbz",
-  "notes": "그룹 편집 모드 내부 선택 시 편집 모드를 자동 종료(close_active)하여 형제 동 점선 메쉬 잔상을 완전히 제거"
+  "notes": "그룹 편집 모드 내부 실행 시 트랜잭션 충돌로 중단되던 오류(close_active 위치) 해결 및 중첩 그룹 격리 안정화"
 }
