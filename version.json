@@ -1,5 +1,5 @@
 {
-  "version": "1.7.2",
+  "version": "1.7.3",
   "url": "https://raw.githubusercontent.com/yuseok-ai/sketchup-auto-elevation/main/auto_elevation_exporter.rbz",
-  "notes": "상위 그룹 내부 선택 시 각 동별 로컬 축 변환 정확도 개선 및 카메라 클리핑(빈 화면/잘림 현상) 해결"
+  "notes": "스케치업 내장 view.zoom 기반 실측 카메라 배치로 측면 빈 화면(클리핑) 및 정면 초근접 잘림 문제 해결"
 }
