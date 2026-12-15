@@ -1,5 +1,5 @@
 {
-  "version": "1.7.4",
+  "version": "1.8.0",
   "url": "https://raw.githubusercontent.com/yuseok-ai/sketchup-auto-elevation/main/auto_elevation_exporter.rbz",
-  "notes": "재귀 월드 좌표 추출로 측면 빈 화면 및 초근접 잘림 완전 해결, 작업 중 ESC 키 즉시 중단 및 원상복구 기능 추가"
+  "notes": "편집 모드 유지 + InactiveHidden(나머지 모델 숨기기) + 내장 view.zoom 조합으로 중첩 그룹 내 4면 입면도 잘림 및 빈 화면 문제 근본 해결"
 }
