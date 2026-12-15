@@ -1,5 +1,5 @@
 {
-  "version": "1.7.3",
+  "version": "1.7.4",
   "url": "https://raw.githubusercontent.com/yuseok-ai/sketchup-auto-elevation/main/auto_elevation_exporter.rbz",
-  "notes": "스케치업 내장 view.zoom 기반 실측 카메라 배치로 측면 빈 화면(클리핑) 및 정면 초근접 잘림 문제 해결"
+  "notes": "재귀 월드 좌표 추출로 측면 빈 화면 및 초근접 잘림 완전 해결, 작업 중 ESC 키 즉시 중단 및 원상복구 기능 추가"
 }
