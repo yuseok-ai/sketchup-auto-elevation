@@ -1,5 +1,5 @@
 {
-  "version": "1.6.5",
+  "version": "1.6.6",
   "url": "https://raw.githubusercontent.com/yuseok-ai/sketchup-auto-elevation/main/auto_elevation_exporter.rbz",
-  "notes": "투명 여백 자동 크롭(PowerShell) 구문 오류 수정 및 출력 완료 장수 중복 표시 버그 해결"
+  "notes": "main.rb 하단 구문 누락 오류 수정 및 투명 여백 자동 크롭 기능 안정화"
 }
