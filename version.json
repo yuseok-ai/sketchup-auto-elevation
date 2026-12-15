@@ -1,5 +1,5 @@
 {
-  "version": "1.6.8",
+  "version": "1.6.9",
   "url": "https://raw.githubusercontent.com/yuseok-ai/sketchup-auto-elevation/main/auto_elevation_exporter.rbz",
-  "notes": "상위 그룹 내부에 들어가서 개별 동을 다중 선택한 경우에도 형제 동 숨김 및 좌표 변환이 정확히 작동하도록 개선"
+  "notes": "그룹 편집 모드 내부 선택 시 편집 모드를 자동 종료(close_active)하여 형제 동 점선 메쉬 잔상을 완전히 제거"
 }
