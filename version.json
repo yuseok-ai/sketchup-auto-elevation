@@ -1,5 +1,5 @@
 {
-  "version": "1.6.4",
+  "version": "1.6.5",
   "url": "https://raw.githubusercontent.com/yuseok-ai/sketchup-auto-elevation/main/auto_elevation_exporter.rbz",
-  "notes": "다중 동 동일 축척 4면 입면도 및 GitHub 원격 자동 업데이트 기능 탑재"
+  "notes": "투명 여백 자동 크롭(PowerShell) 구문 오류 수정 및 출력 완료 장수 중복 표시 버그 해결"
 }
