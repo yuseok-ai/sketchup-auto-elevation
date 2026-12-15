@@ -1,5 +1,5 @@
 {
-  "version": "1.7.0",
+  "version": "1.7.1",
   "url": "https://raw.githubusercontent.com/yuseok-ai/sketchup-auto-elevation/main/auto_elevation_exporter.rbz",
-  "notes": "그룹 편집 모드 내부 실행 시 트랜잭션 충돌로 중단되던 오류(close_active 위치) 해결 및 중첩 그룹 격리 안정화"
+  "notes": "SketchUp::View에 존재하지 않는 rendering_options 메서드 호출(NoMethodError) 수정"
 }
