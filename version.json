@@ -1,5 +1,5 @@
 {
-  "version": "1.6.6",
+  "version": "1.6.8",
   "url": "https://raw.githubusercontent.com/yuseok-ai/sketchup-auto-elevation/main/auto_elevation_exporter.rbz",
-  "notes": "main.rb 하단 구문 누락 오류 수정 및 투명 여백 자동 크롭 기능 안정화"
+  "notes": "상위 그룹 내부에 들어가서 개별 동을 다중 선택한 경우에도 형제 동 숨김 및 좌표 변환이 정확히 작동하도록 개선"
 }
