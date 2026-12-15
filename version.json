@@ -1,5 +1,5 @@
 {
-  "version": "1.7.1",
+  "version": "1.7.2",
   "url": "https://raw.githubusercontent.com/yuseok-ai/sketchup-auto-elevation/main/auto_elevation_exporter.rbz",
-  "notes": "SketchUp::View에 존재하지 않는 rendering_options 메서드 호출(NoMethodError) 수정"
+  "notes": "상위 그룹 내부 선택 시 각 동별 로컬 축 변환 정확도 개선 및 카메라 클리핑(빈 화면/잘림 현상) 해결"
 }
