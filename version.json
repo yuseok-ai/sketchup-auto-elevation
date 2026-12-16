@@ -1,5 +1,5 @@
 {
-  "version": "1.8.1",
+  "version": "2.0.0",
   "url": "https://raw.githubusercontent.com/yuseok-ai/sketchup-auto-elevation/main/auto_elevation_exporter.rbz",
   "notes": "편집 모드 유지 + InactiveHidden(나머지 모델 숨기기) + 내장 view.zoom 조합으로 중첩 그룹 내 4면 입면도 잘림 및 빈 화면 문제 근본 해결"
 }
